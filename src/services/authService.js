@@ -19,7 +19,7 @@ const apiClient = axios.create({
  */
 export const checkServerHealth = async () => {
   try {
-    const response = await axios.get('http://localhost:5000/api/health')
+    const response = await axios.get(`${API_BASE_URL}/health`)
     return response.data.success
   } catch (error) {
     console.error('Server health check failed:', error)
